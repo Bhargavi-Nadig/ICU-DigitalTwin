@@ -56435,7 +56435,7 @@ export default function ICUDigitalTwinDashboard() {
     },
     { id: "audit", label: "Audit Log", icon: ScrollText, show: canSeeAudit },
 
-    { id: "mimic", label: "MIMIC-IV Twin", icon: Activity, show: true },
+    { id: "mimic", label: "MIMIC-IV Twin", icon: Activity, show: false },
   ];
 
   return (
@@ -56469,7 +56469,7 @@ export default function ICUDigitalTwinDashboard() {
               <div
                 style={{ fontSize: 10, color: COLORS.textFaint, marginTop: -2 }}
               >
-                Production: XGBoost+RF Ensemble · Explained via exact SHAP
+                Production: XGBoost · Explained via exact SHAP
               </div>
             </div>
           </div>
